@@ -2,11 +2,12 @@
 
 Peer-reviewed conference papers, newest first. Each title links to a Google Scholar search for the paper.
 
-**71 publications.** Jump to a year: {ref}`2025 <conference-2025>` · {ref}`2024 <conference-2024>` · {ref}`2023 <conference-2023>` · {ref}`2022 <conference-2022>` · {ref}`2021 <conference-2021>` · {ref}`2020 <conference-2020>` · {ref}`2019 <conference-2019>` · {ref}`2018 <conference-2018>` · {ref}`2017 <conference-2017>` · {ref}`2016 <conference-2016>` · {ref}`2015 <conference-2015>` · {ref}`2014 <conference-2014>` · {ref}`2013 <conference-2013>` · {ref}`2012 <conference-2012>` · {ref}`2011 <conference-2011>` · {ref}`2010 <conference-2010>` · {ref}`2009 <conference-2009>` · {ref}`2007 <conference-2007>` · {ref}`2006 <conference-2006>`
+**72 publications.** Jump to a year: {ref}`2025 <conference-2025>` · {ref}`2024 <conference-2024>` · {ref}`2023 <conference-2023>` · {ref}`2022 <conference-2022>` · {ref}`2021 <conference-2021>` · {ref}`2020 <conference-2020>` · {ref}`2019 <conference-2019>` · {ref}`2018 <conference-2018>` · {ref}`2017 <conference-2017>` · {ref}`2016 <conference-2016>` · {ref}`2015 <conference-2015>` · {ref}`2014 <conference-2014>` · {ref}`2013 <conference-2013>` · {ref}`2012 <conference-2012>` · {ref}`2011 <conference-2011>` · {ref}`2010 <conference-2010>` · {ref}`2009 <conference-2009>` · {ref}`2007 <conference-2007>` · {ref}`2006 <conference-2006>`
 
 (conference-2025)=
-## 2025 (1)
+## 2025 (2)
 
+1. A.L. Gillian-Daniel, R. Cors, W.C. Crone, **V.M. Zavala**, D. Johnson, and K. Phillips. [Forward Fellows: An Extended Onboarding Program to Foster a Sense of Belonging and Research Self-Efficacy in Incoming Graduate Students](https://scholar.google.com/scholar?q=%22Forward+Fellows%3A+An+Extended+Onboarding+Program+to+Foster+a+Sense+of+Belonging+and+Research+Self-Efficacy+in+Incoming+Graduate+Students%22). *ASEE Annual Conference & Exposition*, 2025. [\[doi\]](https://doi.org/10.18260/1-2--56586)
 1. Y.R. Cortés-Peña and **V.M. Zavala**. [Phenomena-Based Graph Representations and Applications to Chemical Process Simulation](https://scholar.google.com/scholar?q=%22Phenomena-Based+Graph+Representations+and+Applications+to+Chemical+Process+Simulation%22). *Proceedings of ESCAPE-35*, 2025. [\[doi\]](https://doi.org/10.69997/sct.152278) [\[preprint\]](https://doi.org/10.26434/chemrxiv-2025-86jhv)
 
 (conference-2024)=

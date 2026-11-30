@@ -27,6 +27,8 @@ Postdoctoral researchers and graduate students advised, with their former instit
 
 | Name | Former institution | Years | Notes |
 |---|---|---|---|
+| Liliana Wuerth | Georgia Tech | 2026-Present | Co-Advised with Avraamidou |
+| Yunming Xu | Ohio State | 2026-Present |  |
 | Jadiel Lopez Gonzalez | University of Puerto Rico | 2026-Present |  |
 | Manuel Gomez Ochoa | Univ Cartagena | 2025-Present |  |
 | Ethan Deutsch | Ohio State | 2024-Present | Co-Advised with Cersonsky |

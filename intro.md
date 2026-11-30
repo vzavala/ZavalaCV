@@ -38,7 +38,7 @@ Current and past grants
 :link-type: doc
 :class-card: landing-card
 
-223 articles, grouped by year
+224 articles, grouped by year
 :::
 
 :::{grid-item-card} Conference Publications
@@ -46,7 +46,7 @@ Current and past grants
 :link-type: doc
 :class-card: landing-card
 
-71 peer-reviewed conference papers
+72 peer-reviewed conference papers
 :::
 
 :::{grid-item-card} Books and Book Chapters
@@ -94,7 +94,7 @@ Open-source tools such as Plasmo.jl, MadNLP.jl and InfiniteOpt.jl
 :link-type: doc
 :class-card: landing-card
 
-46 postdocs and graduate students
+48 postdocs and graduate students
 :::
 
 :::{grid-item-card} Teaching
@@ -123,4 +123,4 @@ Seminars and lectures by year
 
 ::::
 
-*Generated from the LaTeX CV on November 14, 2026.*
+*Generated from the LaTeX CV on November 29, 2026.*
