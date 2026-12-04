@@ -15,3 +15,4 @@ Open-source software and educational products developed by the group.
 | **Lakeland** | K-12 Video Game | <https://fielddaylab.wisc.edu/play/lakeland> |
 | **Bloom** | K-12 Video Game | <https://fielddaylab.wisc.edu> |
 | **ADAM** | Advanced Decision-Making and Modeling | <https://doi.org/10.1016/j.compchemeng.2022.107911> |
+| **ChemE Digital Twins** | Interactive Digital Twins for Chemical Engineering Education | <https://doi.org/10.5281/zenodo.24845219> |
