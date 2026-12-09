@@ -4,6 +4,7 @@ Editorial roles, leadership positions, committees and conference organization.
 
 ## Current Roles
 
+- Founder and Co-Organizer, PSE in Mexico Workshop (annual workshop and short courses on modern process systems engineering tools for students and researchers in Mexico), 2023-Present (4 editions)
 - Member, AspenTech Academy, 2025-Present
 - Trustee, Computer Aids for Chemical Engineering (CACHE), 2023-Present
 - Associate Editor, Industrial and Engineering Chemistry Research, ACS, 2024-Present
@@ -14,6 +15,7 @@ Editorial roles, leadership positions, committees and conference organization.
 
 ## Past Roles
 
+- Creator, ChemE Digital Twins (collection of interactive digital twins for chemical engineering education), now distributed through CACHE
 - Director, Computing and Systems Technology Division, AIChE, 2023-2025
 - Director, Wisconsin Center of Systemic Change, 2024-2025
 - Executive Committee, Materials Science and Engineering Center (UW-Madison), 2018-2020

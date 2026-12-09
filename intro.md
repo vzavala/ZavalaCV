@@ -123,4 +123,4 @@ Seminars and lectures by year
 
 ::::
 
-*Generated from the LaTeX CV on December 4, 2026.*
+*Generated from the LaTeX CV on December 9, 2026.*

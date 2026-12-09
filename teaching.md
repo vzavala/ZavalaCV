@@ -13,4 +13,4 @@ Courses taught at UW-Madison.
 
 - **[Statistics for Chemical Engineers](https://zavalab.gitbook.io/statschemebook)**: GitBook Companion to the Textbook
 - **[Unsolicited Advice for Young Scientists](https://vzavala.github.io/UnsolicitedAdvice/)**: Online Handbook for PhD Students, Postdocs and Young Faculty (Jupyter Book)
-- **[ChemE Digital Twins](https://vzavala.github.io/CBEResources/CaseStudies/cbe-digital-twins/)**: Online Collection of Interactive Digital Twins and Course Problem Sets for Chemical Engineering Education
+- **[ChemE Digital Twins](https://vzavala.github.io/CBEResources/CaseStudies/cbe-digital-twins/)**: Online Collection of Interactive Digital Twins and Course Problem Sets for Chemical Engineering Education (now distributed through CACHE)
