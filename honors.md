@@ -1,9 +1,10 @@
 # Honors and Awards
 
-19 awards and fellowships, and 12 named lectures and plenary or keynote invitations.
+20 awards and fellowships, and 12 named lectures and plenary or keynote invitations.
 
 ## Awards and Fellowships
 
+- Vilas Distinguished Achievement Professorship, UW-Madison, 2026
 - Senior Member, National Academy of Inventors, 2026
 - Culture Champion Award, UW-Madison, 2026
 - Harvey Spangler Award for Innovative Teaching and Learning Practice, UW-Madison, 2024
