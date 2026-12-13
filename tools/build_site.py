@@ -425,7 +425,6 @@ def intro_page(sec, counts):
     title_lines = head[1:4]
     email = re.search(r"<([^>]*@[^>]*)>", " ".join(head))
     site = re.search(r"Website:\s*<([^>]*)>", " ".join(head))
-    today = datetime.date.today().strftime("%B %-d, %Y")
     lines = ["# " + name, "",
              "**%s** · %s" % (title_lines[0], " · ".join(title_lines[1:])), "",
              " · ".join(filter(None, [
@@ -441,7 +440,7 @@ def intro_page(sec, counts):
     for title, doc, desc in counts:
         lines += [":::{grid-item-card} " + title, ":link: " + doc, ":link-type: doc",
                   ":class-card: landing-card", "", desc, ":::", ""]
-    lines += ["::::", "", "*Generated from the LaTeX CV on %s.*" % today, ""]
+    lines += ["::::", "", "*Last updated: %s*" % LAST_UPDATED, ""]
     return "\n".join(lines)
 
 
@@ -478,6 +477,11 @@ parts:
 
 def main():
     cv_dir = Path(sys.argv[1]) if len(sys.argv) > 1 else DEFAULT_CV_DIR
+    # Same date as the PDF's footer ("Last updated", which LaTeX stamps when the PDF is built)
+    global LAST_UPDATED
+    pdf = cv_dir / TEX_NAME.replace(".tex", ".pdf")
+    stamp = datetime.date.fromtimestamp(pdf.stat().st_mtime) if pdf.exists() else datetime.date.today()
+    LAST_UPDATED = stamp.strftime("%B %-d, %Y")
     sec = split_sections((cv_dir / TEX_NAME).read_text(encoding="utf-8"))
     bib = parse_bib((cv_dir / BIB_NAME).read_text(encoding="utf-8"))
     kw = lambda k: [e for e in bib if e.get("keywords", "").strip() == k]
