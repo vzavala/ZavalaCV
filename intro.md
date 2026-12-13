@@ -38,7 +38,7 @@ Current and past grants
 :link-type: doc
 :class-card: landing-card
 
-224 articles, grouped by year
+225 articles, grouped by year
 :::
 
 :::{grid-item-card} Conference Publications
@@ -123,4 +123,4 @@ Seminars and lectures by year
 
 ::::
 
-*Generated from the LaTeX CV on December 9, 2026.*
+*Generated from the LaTeX CV on December 13, 2026.*
