@@ -409,6 +409,9 @@ def software_page(sec):
             desc, name = m.group(1), m.group(2)
             if " " in name and " " not in desc:  # e.g. "Lakeland (K-12 Video Game)"
                 desc, name = name, desc
+            if ";" in name:  # e.g. "ChemE Digital Twins; distributed through CACHE"
+                name, note = [s.strip() for s in name.split(";", 1)]
+                desc += " (%s)" % note
             rows.append(["**%s**" % name, desc, "<%s>" % m.group(3)])
         else:
             m = re.match(r"(.+?)\s*<(.+?)>", n["md"])
