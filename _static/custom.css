@@ -18,6 +18,7 @@ html[data-theme="light"] {
   --pst-color-secondary-highlight: var(--uw-red-dark);
   --pst-color-link: var(--uw-red);
   --pst-color-link-hover: var(--uw-red-dark);
+  --pst-color-link-higher-contrast: var(--uw-red); /* links in tables */
   --pst-color-accent: var(--uw-red);
   --pst-color-target: var(--uw-red-tint-strong);
   --pst-color-success: var(--uw-red);
@@ -39,6 +40,7 @@ html[data-theme="dark"] {
   --pst-color-secondary-highlight: var(--uw-red-dark);
   --pst-color-link: var(--uw-red);
   --pst-color-link-hover: var(--uw-red-dark);
+  --pst-color-link-higher-contrast: var(--uw-red); /* links in tables */
   --pst-color-accent: var(--uw-red);
   --pst-color-target: var(--uw-red-tint-strong);
   --pst-color-success: var(--uw-red);
