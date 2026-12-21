@@ -96,3 +96,26 @@ body:has(section#victor-m-zavala) .bd-article-container { max-width: 64rem; }
 
 /* No "#" permalink next to the name on the landing page. */
 section#victor-m-zavala > h1 > a.headerlink { display: none; }
+
+/* Phones */
+@media (max-width: 600px) {
+  html { font-size: 15px; }
+  .bd-article h1 { font-size: 1.8rem; }
+  .bd-article h2 { font-size: 1.4rem; margin-top: 1.8rem; }
+
+  /* Landing cards use the full width, with room for a finger */
+  section#victor-m-zavala .sd-container-fluid { padding: 0; }
+  .landing-card .sd-card-body { padding: 0.65rem 0.8rem; }
+  .landing-card .sd-card-text { font-size: 0.87rem; }
+
+  /* Tables become a list: one entry per row, first cell as its title, headings dropped */
+  .bd-article table.table,
+  .bd-article table.table :is(tbody, tr, td) { display: block; width: 100%; border: 0; }
+  .bd-article table.table thead { display: none; }
+  .bd-article table.table tr { padding: 0.6rem 0.2rem; border-bottom: 1px solid var(--pst-color-border); background: none; }
+  .bd-article table.table td { padding: 0.05rem 0; background: none; text-align: left; overflow-wrap: anywhere; }
+  .bd-article table.table td p { margin: 0; }
+  .bd-article table.table td:first-child { font-weight: 600; }
+  .bd-article table.table td:has(p:empty) { display: none; }
+  section#teaching table.table td:last-child p::before { content: "Times taught: "; }
+}

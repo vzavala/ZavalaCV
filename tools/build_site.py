@@ -437,8 +437,8 @@ def intro_page(sec, counts):
                  "[ORCID](%s)" % ORCID,
                  "**[Full CV (PDF)](%s)**" % CV_PDF_URL])), "",
              "This site is a navigator for my curriculum vitae: the full CV is long, so it "
-             "is split into short pages. Pick a section below, use the sidebar, or search "
-             "(press `/`).", "",
+             "is split into short pages. Pick a section below, use the menu, or search.",
+             "",
              "::::{grid} 1 2 3 3", ":gutter: 2", ""]
     for title, doc, desc in counts:
         lines += [":::{grid-item-card} " + title, ":link: " + doc, ":link-type: doc",

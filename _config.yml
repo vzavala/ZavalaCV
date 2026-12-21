@@ -25,6 +25,7 @@ html:
 
 sphinx:
   config:
+    myst_linkify_fuzzy_links: false  # only full URLs become links (not "B.Sc.")
     html_show_sourcelink: false
     html_extra_path: [extra]
     html_theme_options:
