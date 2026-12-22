@@ -38,7 +38,7 @@ Current and past grants
 :link-type: doc
 :class-card: landing-card
 
-225 articles, grouped by year
+226 articles, grouped by year
 :::
 
 :::{grid-item-card} Conference Publications
@@ -123,4 +123,4 @@ Seminars and lectures by year
 
 ::::
 
-*Last updated: December 15, 2026*
+*Last updated: December 22, 2026*

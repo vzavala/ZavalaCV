@@ -1,10 +1,10 @@
 # Recent Invited Talks
 
-About 175 invited talks, seminars and lectures, by year.
+About 176 invited talks, seminars and lectures, by year.
 
-## 2027 (5)
+## 2027 (6)
 
-ESCAPE; PSE; FOCAPO/CPC; New York University; UC Berkeley.
+ESCAPE; PSE; FOCAPO/CPC; New York University; UC Berkeley; ASABE CBS Hour Webinar.
 
 ## 2026 (10)
 
